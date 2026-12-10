@@ -1,16 +1,16 @@
-// inclusi贸n de bibliotecas:
+// inclusi髇 de bibliotecas:
 #include <windows.h>
 #include <glut.h>
 #include <stdio.h>
 #include <stdlib.h>
 #include <math.h>
 
-// definici贸n de constantes
+// definici髇 de constantes
 #define INCREMENTO .02
 #define DISTANCIA 1
 #define PI 3.1416
 
-// variable que indica si las 贸rbitas est谩n visibles
+// variable que indica si las 髍bitas est醤 visibles
 int orbita = 1;
 
 // variables para los movimientos
@@ -20,12 +20,12 @@ float beta = PI / 6;
 void myTeclado(unsigned char tras, int x, int y)
 {
     switch (tras) {
-        // si se pulsa el 0 se ocultan las 贸rbitas
-        // si las 贸rbitas est谩n ocultas, se muestran
+        // si se pulsa el 0 se ocultan las 髍bitas
+        // si las 髍bitas est醤 ocultas, se muestran
     case '0':
         orbita = !orbita;
         break;
-        // si se pulsa el 9 se quita la iluminaci贸n del dibujo
+        // si se pulsa el 9 se quita la iluminaci髇 del dibujo
     case '9':
 
         break;
@@ -44,7 +44,7 @@ void myTeclasespeciales(int cursor, int x, int y)
 {
     switch (cursor)
     {
-        // GIROS DE LA C脕MARA:
+        // GIROS DE LA C罬ARA:
         // flecha arriba
     case GLUT_KEY_UP:
         beta += INCREMENTO;
@@ -65,7 +65,7 @@ void myTeclasespeciales(int cursor, int x, int y)
         break;
     }
 
-    // se limitan los 谩ngulos alpha y beta en el rango [0, 2*PI]
+    // se limitan los 醤gulos alpha y beta en el rango [0, 2*PI]
     if (alpha >= PI * 2.0 && alpha <= 0) alpha = 0;
     if (beta >= PI * 2.0 && beta <= 0) beta = 0;
 
@@ -73,7 +73,7 @@ void myTeclasespeciales(int cursor, int x, int y)
     glutPostRedisplay();
 }
 
-// funci贸n para dibujar los ejes
+// funci髇 para dibujar los ejes
 void myEjes() {
 
     glColor3f(0.0f, 0.0f, 1.0f);

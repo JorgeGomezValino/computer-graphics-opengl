@@ -1,9 +1,9 @@
-// inclusi√≥n de librer√≠as
+// inclusiÛn de librerÌas
 #include <stdio.h>
 #include <stdlib.h>
 #include <string.h>
 
-// definici√≥n de constantes
+// definiciÛn de constantes
 #define CR 0.0175
 #define MYTIEMPO 41
 
@@ -24,8 +24,8 @@ typedef struct{
 } vector;
 
 
-// defino el objeto gen√©rico (astro)
-// est√° dotado de velocidad y aceleraci√≥n lineal y angular
+// defino el objeto genÈrico (astro)
+// est· dotado de velocidad y aceleraciÛn lineal y angular
 typedef struct{
 
     float distancia;
@@ -35,7 +35,7 @@ typedef struct{
     float angulo_rot;
     int tamano;
     int listaRender;
-    float r,g,b; // se definen 3 variables correspondientes a los colores (red, green, blue) para inicializarlas al principio del programa y no tener que andar cambiandolas despu√©s
+    float r,g,b; // se definen 3 variables correspondientes a los colores (red, green, blue) para inicializarlas al principio del programa y no tener que andar cambiandolas despuÈs
     GLuint textura;
 
 } objeto;
