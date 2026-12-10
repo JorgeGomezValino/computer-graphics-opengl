@@ -49,9 +49,9 @@ void inicializarArrayRocas() {
 		roca[i] = true;
 	}
 
-	xRoca[0] = -(200 * MAX_ROCAS) - 960;             //L√çNEA DE INICIO para la aparici√≥n de rocas
+	xRoca[0] = -(200 * MAX_ROCAS) - 960;             //LÕNEA DE INICIO para la apariciÛn de rocas
 
-	for (int i = 0; i < MAX_ROCAS; i++) {				//aparici√≥n aleatoria yIndex para cada roca
+	for (int i = 0; i < MAX_ROCAS; i++) {				//apariciÛn aleatoria yIndex para cada roca
 		yRoca[i] = rand() % 960;
 		if (int(yRoca[i]) % 2)
 			yRoca[i] *= -1;
@@ -274,7 +274,7 @@ void mostrarPantallaJuego()
 }
 void generarRocas() {
 
-	if (xRoca[0] >= 1920) {      //Si la √∫ltima pantalla llega al final de la pantalla, entonces pasa al siguiente nivel
+	if (xRoca[0] >= 1920) {      //Si la ˙ltima pantalla llega al final de la pantalla, entonces pasa al siguiente nivel
 		inicializarArrayRocas();
 		mostrarPantallaJuego();
 	}
@@ -306,7 +306,7 @@ void teclas(unsigned char tecla, int x, int y) {
 	if (tecla == 'w') yNave += VELOCIDAD_NAVE;
 	if (tecla == 's') yNave -= VELOCIDAD_NAVE;
 
-	// Mantener la nave dentro de los l√≠mites de la ventana
+	// Mantener la nave dentro de los lÌmites de la ventana
 	if (xNave + ANCHO_NAVE / 2 > 960) xNave = 960 - ANCHO_NAVE / 2;
 	if (xNave - ANCHO_NAVE / 2 < -960) xNave = -960 + ANCHO_NAVE / 2;
 	if (yNave + ALTO_NAVE / 2 > 540) yNave = 540 - ALTO_NAVE / 2;
@@ -325,7 +325,7 @@ void miInit()
 	glMatrixMode(GL_MODELVIEW);
 }
 
-void IdleCallBack() {			//cuando no hay interacci√≥n del usuario
+void IdleCallBack() {			//cuando no hay interacciÛn del usuario
 	actualizar();
 }
 void main(int argc, char** argv) {
